@@ -1,0 +1,6 @@
+flask==3.1.2
+gunicorn==23.0.0
+python-telegram-bot==22.5
+psycopg2-binary
+sqlalchemy
+flask-sqlalchemy
